@@ -1,2 +1,3 @@
 Vladi's Cold Feet – Project
 This project tracks how cold Vladi's feet are during coding.
+== Temperature Log ==
