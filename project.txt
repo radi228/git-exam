@@ -10,3 +10,4 @@ Morning: 12°C – toes freezing
 End of daily log.
 == Exam Summary ==
 Used git branch, switch, commit, push, and upstream tracking.
+Final status: Vladi's feet = warm, exam = passed (hopefully).
