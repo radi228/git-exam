@@ -1,1 +1,2 @@
 This is my Git exam project.
+More details about the project.
