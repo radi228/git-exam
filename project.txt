@@ -4,3 +4,5 @@ This project tracks how cold Vladi's feet are during coding.
 Morning: 12°C – toes freezing
 == Solutions ==
 - Wear thicker socks
+- Drink hot tea while coding
+- Put feet on warm laptop charger (not recommended lad)
